@@ -282,10 +282,94 @@
             font-size: 0.9rem;
         }
         
+        /* Projects Section */
+        .projects {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .project-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            border-color: #667eea;
+        }
+        
+        .project-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .project-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .project-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .project-card p {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .project-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-tag {
+            background: white;
+            color: #667eea;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            border: 1px solid #667eea;
+        }
+        
+        .project-link {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        .project-link:hover {
+            color: #764ba2;
+        }
+        
         /* Tech Stack */
         .tech-stack {
             padding: 80px 0;
-            background: white;
+            background: #f8f9fa;
         }
         
         .tech-grid {
@@ -496,6 +580,7 @@
             <div class="logo">Emmanuel Omonu</div>
             <ul class="nav-links">
                 <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#how-it-works">How It Works</a></li>
                 <li><a href="#testimonials">Testimonials</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -620,6 +705,100 @@
         </div>
     </section>
 
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects & Tools</h2>
+            <p class="section-subtitle">Real tools I've built and deployed</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🎣</div>
+                    <h3>Ghostlink</h3>
+                    <p class="project-badge">Phishing Framework</p>
+                    <p>Self-hosted phishing framework that doesn't get flagged. Zero CDN, zero third-party JS, captures credentials, device fingerprints, camera frames. Bypasses Cloudflare detection.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">No CDN</span>
+                        <span class="feature-tag">Cloudflare Bypass</span>
+                        <span class="feature-tag">Camera Capture</span>
+                        <span class="feature-tag">Device Fingerprinting</span>
+                    </div>
+                    <a href="https://github.com/omonux/ghostlink" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">🤖</div>
+                    <h3>AgentForge</h3>
+                    <p class="project-badge">AI Operations Workspace</p>
+                    <p>Private AI operations workspace for businesses. Automate commerce inquiries, YouTube workflows, data analytics, and API integrations. Built with React, Node.js, and Neon PostgreSQL.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">AI Agents</span>
+                        <span class="feature-tag">Automation</span>
+                        <span class="feature-tag">Dashboard</span>
+                        <span class="feature-tag">Live Product</span>
+                    </div>
+                    <a href="https://agentforge-omonux.onrender.com" target="_blank" class="project-link">Try Live Demo →</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">🛡️</div>
+                    <h3>PhishGuard</h3>
+                    <p class="project-badge">Security Scanner</p>
+                    <p>Real-time URL security scanner that analyzes URLs for phishing indicators, checks against blacklists, and alerts users of potential threats before they click.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">URL Analysis</span>
+                        <span class="feature-tag">Blacklist Check</span>
+                        <span class="feature-tag">Real-time</span>
+                        <span class="feature-tag">Python</span>
+                    </div>
+                    <a href="https://github.com/omonux/PhishGuard-Real-Time-URL-Security-Scanner" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">💻</div>
+                    <h3>CyberDeck</h3>
+                    <p class="project-badge">Terminal Toolkit</p>
+                    <p>Turn your terminal into a hacker's cockpit — live weather for your IP, IP recon + geolocation, fake network scan, system stats, and rotating hacker quotes. Zero config.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">IP Recon</span>
+                        <span class="feature-tag">Weather</span>
+                        <span class="feature-tag">System Stats</span>
+                        <span class="feature-tag">Zero Config</span>
+                    </div>
+                    <a href="https://github.com/omonux/cyberdeck" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">🔍</div>
+                    <h3>CyberNeurova</h3>
+                    <p class="project-badge">Secret Scanner</p>
+                    <p>Agent-based defensive secret scanner for repositories. Finds leaked AWS keys, Google AIza keys, Stripe keys, RSA private keys, and more in public repos/orgs.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">Secret Detection</span>
+                        <span class="feature-tag">AWS Keys</span>
+                        <span class="feature-tag">Stripe Keys</span>
+                        <span class="feature-tag">GitHub Scanning</span>
+                    </div>
+                    <a href="https://github.com/omonux" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">📝</div>
+                    <h3>Cyberlord Blog</h3>
+                    <p class="project-badge">Security Blog</p>
+                    <p>Terminal-styled security blog — field notes on phishing, password hygiene, and network hardening. Static HTML/CSS/JS, deployable via GitHub Pages.</p>
+                    <div class="project-features">
+                        <span class="feature-tag">Security Tips</span>
+                        <span class="feature-tag">Terminal Style</span>
+                        <span class="feature-tag">Static Site</span>
+                        <span class="feature-tag">Free Hosting</span>
+                    </div>
+                    <a href="https://github.com/omonux/cyberlord-blog" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Tech Stack -->
     <section class="tech-stack">
         <div class="container">
@@ -727,6 +906,7 @@
                     <h3>Quick Links</h3>
                     <ul>
                         <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#how-it-works">How It Works</a></li>
                         <li><a href="#testimonials">Testimonials</a></li>
                         <li><a href="#contact">Contact</a></li>
